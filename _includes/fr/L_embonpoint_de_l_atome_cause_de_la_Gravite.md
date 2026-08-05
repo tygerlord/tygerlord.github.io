@@ -1,9 +1,3 @@
----
-layout: post_fr
-title_en: /en/The-Fat-of-the-Atom,-Cause-of-Gravity? 
-tags: [physique,gravité,espace-temps,courbure]  
-excerpt: L'embonpoint de l'atome est-il la cause de la Gravité ? Une hypothèse pour comprendre ce mystère. ---
----
 
 
 ## La gravité, action à distance immédiate ##
@@ -52,4 +46,4 @@ Nous pourrions alors envisager cette déformation spatiale comme un effet nature
 Enfin, il faudra sans doute attendre une vraie théorie soumisse à l'épreuve des fait capable d'expliquer les mystères qui entourent encore la Gravité. Mais je vous laisse là avec mon point de vue personnelle qui ne fait pas encore l'objet de recherches à ma connaissance.
 
 
-A Sandra
+<div style="text-align: right">A Sandra</div>
