@@ -24,6 +24,10 @@ excerpt: L'embonpoint de l'atome est-il la cause de la Gravité ? Une hypothèse
   p, h1, h2, h3, h4  {
     text-align: justify; 
   }
+
+  #gravity {
+    text-align: center;
+  } 
 }
 </style>
 

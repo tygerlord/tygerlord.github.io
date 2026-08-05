@@ -32,8 +32,9 @@ Prenons deux objets séparés par une certaine distance. Si chaque atome de mati
 
 C'est là le cœur même de cette hypothèse très originale : si les atomes constitutifs des corps célestels grossissent tous en proportion identique, alors la distance séparant deux objets immobiles semble réduire elle-même sans nécessité d'action mécanique extérieure quelconque pour provoquer ce phénomène observé macroscopiquement par un spectateur extérieur à cette situation expérimentale particulière. L'observateur et son appareil de mesure grandit simultanément aux atomes de sa matière corporelle propre, rendant ainsi transparents ces changements qui se produisent sans qu'on en ait conscience dans notre vie quotidienne dès lors que l'observateur, l'instrument de mesure, et les objets grossissent dans les mêmes proportions !
 
-
-<img src="/assets/img/gravité.apng" alt="Gravité effet" width="200" />
+<div id="gravity">
+    <img src="/assets/img/gravité.png" alt="Gravité effet" width="450" />
+</div>
 
 Cette interprétation permettrait donc effectivement de comprendre le mécanisme fondamental sous-jacent à ce que nous appelons couramment « Gravité » comme une attraction universelle spontanée entre les corps matériels sans recourir nécessairement aux postulats géométriques sur l'espace-temps qui semblent poser d'autres problèmes conceptuels supplémentaires lorsqu'on veut vraiment réfléchir avec rigueur logique et non simplement par habitude intellectuelle acquise pendant des années entières d'études scientifiques classiques.
 
