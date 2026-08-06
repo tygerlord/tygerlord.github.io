@@ -31,7 +31,7 @@ Dans ce modèle, si chaque atome subit cette dilution progressive et que l'obser
 
 Cette approche contourne l'impossibilité de concilier des courbures spatio-temporelles avec les principes quantiques. Elle propose enfin que la gravité soit un effet d'intérieur (électromagnétisme/volume) plutôt qu'un postulat externe, simplifiant la modélisation physique en évitant le recours nécessaire à une géométrie complexe de l'espace-temps pour expliquer ce phénomène universel sans médiation directe.
 
-## Conclusion : La gravité comme effet d'expansion universelle
+## Conclusion : La gravité comme effet d'expansion universelle ##
 
 Selon ce modèle alternatif, la chute libre et l’attraction terrestre ne résultent pas de forces invisibles ou d’une courbure du temps-espace, mais d’un phénomène géométrique : une dilatation volumétrique simultanée et uniforme de toute la matière dans l'univers.
 
