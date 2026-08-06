@@ -1,6 +1,6 @@
 ---
 layout: post_fr
-title_en: /en/2026/12/08/The-fat-of-the-atom-cause-of-Gravity.html 
+title_en: /en/2026/08/12/The-fat-of-the-atom-cause-of-Gravity.html 
 tags: [physique,gravité,espace-temps,courbure]
 excerpt: L'embonpoint de l'atome est-il la cause de la Gravité ? Une hypothèse pour comprendre ce mystère. 
 ---
