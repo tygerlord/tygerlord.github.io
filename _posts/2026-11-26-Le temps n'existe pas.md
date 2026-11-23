@@ -1,8 +1,7 @@
 ---
-layout: post_fr
-title_en: /en/2026/08/12/The-fat-of-the-atom-cause-of-Gravity.html 
-tags: [physique,gravité,espace-temps,courbure]
-excerpt: L'embonpoint de l'atome est-il la cause de la Gravité ? Une hypothèse pour comprendre ce mystère. 
+layout: post
+tags: [physique,gravité,espace-temps,courbure,temps]
+excerpt: Le temps un paradoxe.
 ---
 
 <style>
@@ -31,5 +30,5 @@ excerpt: L'embonpoint de l'atome est-il la cause de la Gravité ? Une hypothèse
 }
 </style>
 
-{% include fr/L_embonpoint_de_l_atome_cause_de_la_Gravite.md %}
+{% include Le_temps_n_existe_pas.md %}
 

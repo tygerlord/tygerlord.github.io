@@ -106,7 +106,7 @@ circuit.draw(output='mpl', scale=0.5)#style=style)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_9_0.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_9_0.png)
 
 
 
@@ -145,7 +145,7 @@ q.visualization.plot_histogram(counts)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_11_1.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_11_1.png)
 
 
 
@@ -292,7 +292,7 @@ circuit.draw(output='mpl', scale=0.5)#style=style)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_17_0.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_17_0.png)
 
 
 
@@ -330,7 +330,7 @@ q.visualization.plot_histogram(counts)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_19_1.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_19_1.png)
 
 
 
@@ -454,7 +454,7 @@ circuit.draw(output='mpl', scale=0.5)#style=style)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_24_0.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_24_0.png)
 
 
 
@@ -492,7 +492,7 @@ q.visualization.plot_histogram(counts)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_26_1.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_26_1.png)
 
 
 
@@ -608,7 +608,7 @@ circuit.draw(output='mpl', scale=0.5)#style=style)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_31_0.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_31_0.png)
 
 
 
@@ -646,7 +646,7 @@ q.visualization.plot_histogram(counts)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_33_1.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_33_1.png)
 
 
 
@@ -760,7 +760,7 @@ circuit.draw(output='mpl', scale=0.5)#style=style)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_38_0.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_38_0.png)
 
 
 
@@ -798,7 +798,7 @@ q.visualization.plot_histogram(counts)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_40_1.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_40_1.png)
 
 
 
@@ -929,7 +929,7 @@ circuit.draw(output='mpl', scale=0.5)#style=style)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_46_0.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_46_0.png)
 
 
 
@@ -967,7 +967,7 @@ q.visualization.plot_histogram(counts)
 
 
 
-![png](le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_48_1.png)
+![png](/assets/img/le%20piege%20avec%20grover_files/le%20piege%20avec%20grover_48_1.png)
 
 
 

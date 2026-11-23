@@ -1,6 +1,5 @@
 ---
-layout: post_fr
-title_en: /en/2023/01/10/ChatGPT-the-great-replacement
+layout: post
 tags: [chatgpt,humanoide,robot,travail] 
 excerpt: ChatGPT, nos sociétés condamnées ?
 ---

@@ -2,9 +2,7 @@ repository: tygerlord/tygerlord.github.io
 remote_theme: pages-themes/slate@v0.2.0
 
 title: Le blog du Tigre
-title_en: The Tiger's Blog
 description: Divers sujets techniques et philosophiques qui m'intéressent
-description_en: Various technical and philosophical topics that interest me
 lang: fr_FR
 github:
   is_project_page: false
@@ -14,7 +12,19 @@ defaults:
       path: "assets/img"
     values:
       image: true
-      
+
 plugins:
 - jekyll-remote-theme
 
+# Le contenu anglais est conservé dans le dépôt mais exclu du site généré.
+# Attention : définir `exclude` remplace les exclusions par défaut de Jekyll,
+# il faut donc y conserver `vendor`, `Gemfile`, etc.
+exclude:
+- en
+- vendor
+- Gemfile
+- Gemfile.lock
+- .bundle
+- .cache
+- .config
+- .local

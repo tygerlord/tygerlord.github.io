@@ -1,6 +1,5 @@
 ---
-layout: post_fr
-title_en: /en/2022/05/10/
+layout: post
 tags: [poésie] 
 excerpt: pensée mélancolique
 ---

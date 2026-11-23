@@ -1,9 +1,9 @@
 ---
-layout: post_fr
+layout: post
 excerpt: Arguments pour.
 tags: [physique,onde,corpuscule,dualité,onde corpuscule,lumière,vitesse,Einstein] 
 ---
-{% include fr/Et_si_Einstein_avait_ete_aveugle_intro.md %}
+{% include Et_si_Einstein_avait_ete_aveugle_intro.md %}
 
 
 ## *La dualitée onde-corpuscule*
